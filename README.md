@@ -75,3 +75,4 @@ Yes. glTF export is built in, and mov and frame sequence export run through the 
 Live2D and Cubism are trademarks of Live2D Inc. This README describes the Windows release builds of Live2d Cubism Pro and does not redistribute vendor installers or licensed runtime components. Refer to the vendor for licensing terms.
 
 <!-- m:2de1acc7d8 -->
+
